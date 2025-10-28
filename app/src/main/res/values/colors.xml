@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores para el control - Tema Daredevil -->
+    <color name="cross_filled">#B71C1C</color>
+    <color name="cross_empty">#424242</color>
+    <color name="cross_filled_custom">#D32F2F</color>
+    <color name="cross_empty_custom">#757575</color>
+
+    <!-- QuantityStepper colors -->
+    <color name="ripple_tint">#4DB71C1C</color>
+    <color name="teal_700">#B71C1C</color>
+
+    <!-- Colores adicionales para el tema Daredevil -->
+    <color name="daredevil_primary">#B71C1C</color>
+    <color name="daredevil_primary_dark">#8B0000</color>
+    <color name="daredevil_primary_light">#D32F2F</color>
+    <color name="daredevil_accent">#FF6D00</color>
+    <color name="daredevil_background">#0A0A0A</color>
+    <color name="daredevil_surface">#1A1A1A</color>
+    <color name="daredevil_on_surface">#FFFFFF</color>
+</resources>

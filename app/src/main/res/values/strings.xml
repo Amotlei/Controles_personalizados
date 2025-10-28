@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Daredevil Experience</string>
+
+    <!-- Accesibilidad para AdvancedRatingBar -->
+    <string name="rating_bar_default_description">Barra de justicia</string>
+    <string name="rating_bar_current_rating">Nivel de vigilancia: %1$.1f de %2$d estrellas</string>
+    <string name="rating_bar_tap_to_rate">Toca para juzgar</string>
+    <string name="rating_bar_rating_changed">Nivel cambiado a %1$.1f estrellas</string>
+    <string name="rating_bar_half_star">media marca de justicia</string>
+    <string name="rating_bar_full_star">marca completa de justicia</string>
+
+    <!-- Demo screen -->
+    <string name="demo_title">Prueba del Vigilante</string>
+    <string name="demo_basic">Valoración de Héroe</string>
+    <string name="demo_small">Modo Sigiloso</string>
+    <string name="demo_large">Modo Batalla</string>
+    <string name="demo_readonly">Solo Observación</string>
+    <string name="demo_custom_colors">Colores del Diablo de Hell’s Kitchen</string>
+    <string name="current_rating">Nivel: %.1f / %d</string>
+
+    <!-- QuantityStepper strings -->
+    <string name="desc_minus">Reducir intensidad</string>
+    <string name="desc_plus">Aumentar intensidad</string>
+    <string name="desc_quantity">Grado de justicia</string>
+</resources>
